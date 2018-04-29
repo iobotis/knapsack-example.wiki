@@ -1,3 +1,4 @@
 Welcome to the knapsack-example wiki!
 * Option to import database
 * Save collections
+* Base algorithm(extends)
