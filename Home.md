@@ -3,3 +3,4 @@ Welcome to the knapsack-example wiki!
 * Save collections
 * Base algorithm(extends)
 * interface Collection & table metadata.
+* Seed bd function
