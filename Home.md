@@ -4,3 +4,5 @@ Welcome to the knapsack-example wiki!
 * Base algorithm(extends)
 * interface Collection & table metadata.
 * Seed db function
+* Install Trait
+* Save Trait
