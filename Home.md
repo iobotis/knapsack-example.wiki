@@ -6,3 +6,4 @@ Welcome to the knapsack-example wiki!
 * Seed db function
 * Install Trait
 * Save Trait
+* Install option(yes/no) or find collection
