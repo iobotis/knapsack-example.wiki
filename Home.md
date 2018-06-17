@@ -7,3 +7,4 @@ Welcome to the knapsack-example wiki!
 * Install Trait
 * Save Trait
 * Install option(yes/no) or find collection
+* Composer scripts
