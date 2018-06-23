@@ -8,3 +8,4 @@ Welcome to the knapsack-example wiki!
 * Save Trait
 * Install option(yes/no) or find collection
 * Composer scripts
+* Config options table
